@@ -16,3 +16,4 @@ Les dates proposées commencent le lendemain à Marrakech. Le lien du jour prép
 
 Pour recréer la démo après une modification, exécutez `node build.cjs` à la racine. Aucune dépendance à installer.
 # agafay-journeys
+# agafay-demo
